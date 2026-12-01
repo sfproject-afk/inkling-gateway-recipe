@@ -1,0 +1,5 @@
+{
+  "engine": "gr8",
+  "upstream_model": "inkling-2-mini",
+  "max_active": 10
+}
